@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LexIA Juris : droit et fiscalité français (EDIVIA) is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://edivia.fr/
+EDIVIA provides official French data connected to AI, offering products such as LexIA Pro, LexIA Juris for legal and fiscal information, and various real‑estate services. The platform delivers AI‑enhanced tools for property valuation, urban planning, and legal research, accessible via on‑premise deployment or cloud subscription. It serves professionals like notaries, urban planners, and real‑estate agents, providing up‑to‑date regulations, tax codes, and jurisdictional case law.
+
+**Areas:** Company · LegalTech · FrenchLaw · RealEstate · AI
+
+## LexIA Juris : droit et fiscalité français (EDIVIA) on APIs.io
+
+Everything profiled for LexIA Juris : droit et fiscalité français (EDIVIA) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/edivia-fr/](https://apis.io/providers/edivia-fr/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [LexIA Juris : droit et fiscalité français (EDIVIA) API](https://apis.io/apis/edivia-fr/edivia-fr-api/) — LexIA Juris : droit et fiscalité français (EDIVIA) API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostProMcpRequest](https://apis.io/schemas/edivia-fr/edivia-fr-post-pro-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Edivia Fr Context](https://apis.io/jsonld/edivia-fr/edivia-fr-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LexIA Juris : droit et fiscalité français (EDIVIA) API Rules](https://apis.io/rules/edivia-fr/edivia-fr-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [LexIA Juris : droit et fiscalité français (EDIVIA) Domain Security](https://apis.io/security/edivia-fr/edivia-fr-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://edivia.fr/)
+- [Documentation](https://edivia.fr/documentation)
+- [Getting started](https://edivia.fr/offres-developpeurs)
+- [API reference](https://edivia.fr/portal)
+- [Support](https://edivia.fr/contact)
+- [Blog](https://edivia.fr/actualites)
+- [Terms of service](https://edivia.fr/mentions-legales)
+- [Privacy policy](https://edivia.fr/confidentialite)
+
+## API Evangelist rating
+
+**Kin Score 41.5** — developing · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 53.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 23.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 15.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/edivia-fr/](https://apis.io/providers/edivia-fr/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LexIA Juris : droit et fiscalité français (EDIVIA): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/edivia-fr/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
